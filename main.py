@@ -11,7 +11,7 @@ import os
 import sys
 
 LINE = (
-    "The update rebooted my laptop at 3 a.m. to install a feature "
+    "The update rebooted my laptop at 3 a.m. to install a button "
     "that asks if I want to reboot my laptop."
 )
 
